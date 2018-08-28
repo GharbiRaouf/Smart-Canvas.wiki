@@ -1,1 +1,1 @@
-Welcome to the Master-Thesis wiki!
+Welcome to the Smart-Canvas wiki!
